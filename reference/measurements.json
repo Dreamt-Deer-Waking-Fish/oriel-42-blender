@@ -1,0 +1,725 @@
+{
+  "edition": "ORIEL 42 / 1.0",
+  "units": "millimetres and degrees",
+  "source_sha256": "f62db649a0de9c522bb22524234764c83e71d3dafdcecf024bddc3871fbf4d6e",
+  "inventory": {
+    "scene": "ORIEL 42 | Fitting room",
+    "objects": 364,
+    "data": {
+      "EMPTY": 15,
+      "MESH": 310,
+      "CURVE": 19,
+      "FONT": 10,
+      "LIGHT": 5,
+      "CAMERA": 5
+    },
+    "mesh_data": 310,
+    "modifiers": {
+      "SUBSURF": 7,
+      "BEVEL": 241,
+      "WEIGHTED_NORMAL": 241,
+      "ARRAY": 4
+    },
+    "collections": {
+      "00   /   Fitting controls": 9,
+      "01   /   Spring bow": 13,
+      "02.L   /   Guides and slider": 51,
+      "02.R   /   Guides and slider": 52,
+      "03.L   /   Swivelling yoke": 21,
+      "03.R   /   Swivelling yoke": 21,
+      "04.L   /   Foam, liner and driver": 18,
+      "04.R   /   Foam, liner and driver": 18,
+      "05.L   /   Pressure shell": 11,
+      "05.R   /   Pressure shell": 11,
+      "06.L   /   Iris and escutcheon": 36,
+      "06.R   /   Iris and escutcheon": 36,
+      "07.L   /   Locking input": 28,
+      "07.R   /   Locking input": 28,
+      "08   /   Silk and paper": 1,
+      "09   /   Softboxes": 5,
+      "10   /   Contact sheet": 5
+    },
+    "drivers": 6,
+    "materials": 21,
+    "used_materials": 21,
+    "cameras": [
+      [
+        "01 | Portrait",
+        75.0
+      ],
+      [
+        "02 | Suspended",
+        77.0
+      ],
+      [
+        "03 | Iris",
+        86.0
+      ],
+      [
+        "04 | Yoke and guide",
+        91.0
+      ],
+      [
+        "05 | Liner",
+        44.0
+      ]
+    ],
+    "primary": "01 | Portrait",
+    "default_render": [
+      1920,
+      1536,
+      100,
+      "CYCLES",
+      80
+    ],
+    "units": "m",
+    "fonts": [
+      "Bfont Regular"
+    ],
+    "linked_libraries": 0,
+    "file_images": 0,
+    "embedded_help": [
+      "ORIEL 42 | Fitting guide.txt"
+    ],
+    "saved_auto_run_texts": 0,
+    "release_version": "4.5.18 LTS"
+  },
+  "source": {
+    "check": "source",
+    "drivers": 6,
+    "materials": 21,
+    "objects": 364,
+    "settings": [
+      4,
+      5,
+      6,
+      4,
+      5,
+      6
+    ],
+    "shapes": 6,
+    "sweep": 14,
+    "world_mm": {
+      "L": {
+        "axis": [
+          101.0,
+          0.0,
+          -8.0
+        ],
+        "disc": [
+          123.57891,
+          1.9754,
+          -10.3822
+        ],
+        "screen": [
+          90.43874,
+          -0.92399,
+          -6.88573
+        ]
+      },
+      "R": {
+        "axis": [
+          -101.0,
+          0.0,
+          -8.0
+        ],
+        "disc": [
+          -123.57891,
+          1.9754,
+          -10.3822
+        ],
+        "screen": [
+          -90.43874,
+          -0.92399,
+          -6.88573
+        ]
+      }
+    }
+  },
+  "answer": {
+    "check": "answer",
+    "drivers": 6,
+    "materials": 21,
+    "objects": 364,
+    "settings": [
+      7,
+      -3,
+      10,
+      3,
+      8,
+      2
+    ],
+    "shapes": 6,
+    "sweep": 14,
+    "world_mm": {
+      "L": {
+        "axis": [
+          101.00001,
+          0.0,
+          -14.0
+        ],
+        "disc": [
+          123.41301,
+          -1.17462,
+          -17.95744
+        ],
+        "screen": [
+          90.51634,
+          0.54943,
+          -12.14891
+        ]
+      },
+      "R": {
+        "axis": [
+          -101.0,
+          0.0,
+          -6.0
+        ],
+        "disc": [
+          -123.55447,
+          3.16982,
+          -6.79536
+        ],
+        "screen": [
+          -90.45018,
+          -1.48268,
+          -5.62797
+        ]
+      }
+    }
+  },
+  "search": {
+    "L": {
+      "error_mm": 4.2e-05,
+      "next_best_mm": 0.3909982,
+      "settings": [
+        7,
+        -3,
+        10
+      ],
+      "solutions": 1,
+      "tested": 3213
+    },
+    "R": {
+      "error_mm": 4.05e-05,
+      "next_best_mm": 0.3931697,
+      "settings": [
+        3,
+        8,
+        2
+      ],
+      "solutions": 1,
+      "tested": 3213
+    }
+  },
+  "negative_checks": {
+    "rejected": [
+      {
+        "name": "offset L rail -1",
+        "caught": "L outside 0.07 mm target"
+      },
+      {
+        "name": "offset L rail 1",
+        "caught": "L outside 0.07 mm target"
+      },
+      {
+        "name": "offset L toe -1",
+        "caught": "L outside 0.07 mm target"
+      },
+      {
+        "name": "offset L toe 1",
+        "caught": "L outside 0.07 mm target"
+      },
+      {
+        "name": "offset L cant -1",
+        "caught": "L outside 0.07 mm target"
+      },
+      {
+        "name": "offset L cant 1",
+        "caught": "L outside 0.07 mm target"
+      },
+      {
+        "name": "offset R rail -1",
+        "caught": "R outside 0.07 mm target"
+      },
+      {
+        "name": "offset R rail 1",
+        "caught": "R outside 0.07 mm target"
+      },
+      {
+        "name": "offset R toe -1",
+        "caught": "R outside 0.07 mm target"
+      },
+      {
+        "name": "offset R toe 1",
+        "caught": "R outside 0.07 mm target"
+      },
+      {
+        "name": "offset R cant -1",
+        "caught": "R outside 0.07 mm target"
+      },
+      {
+        "name": "offset R cant 1",
+        "caught": "R outside 0.07 mm target"
+      },
+      {
+        "name": "untouched starter",
+        "caught": "L outside 0.07 mm target"
+      },
+      {
+        "name": "L emblem hidden",
+        "caught": "L | Medallion missing or hidden"
+      },
+      {
+        "name": "L lettering",
+        "caught": "Channel mark changed"
+      },
+      {
+        "name": "L vanes",
+        "caught": "Vanes array missing or changed"
+      },
+      {
+        "name": "L grip",
+        "caught": "Knurl array missing or changed"
+      },
+      {
+        "name": "L lining",
+        "caught": "Cushion live subdivision"
+      },
+      {
+        "name": "L actuator",
+        "caught": "Six live simple drivers required"
+      },
+      {
+        "name": "L displaced medallion",
+        "caught": "L geometry does not follow the control readings"
+      },
+      {
+        "name": "L shifted screen",
+        "caught": "L geometry does not follow the control readings"
+      },
+      {
+        "name": "L flat pad",
+        "caught": "L Cushion surface changed [-33.862709045410156, -44.32731246948242, -46.48264694213867]"
+      },
+      {
+        "name": "L large cap",
+        "caught": "L Enamel cap surface changed [4.620203018188477, -51.650909423828125, -53.11547088623047]"
+      },
+      {
+        "name": "L pivot shift",
+        "caught": "L geometry does not follow the control readings"
+      },
+      {
+        "name": "L slid along shell",
+        "caught": "L Forged arc surface changed [-5.625004291534424, -50.03499984741211, -9.313225746154785e-07]"
+      },
+      {
+        "name": "R emblem hidden",
+        "caught": "R | Medallion missing or hidden"
+      },
+      {
+        "name": "R lettering",
+        "caught": "Channel mark changed"
+      },
+      {
+        "name": "R vanes",
+        "caught": "Vanes array missing or changed"
+      },
+      {
+        "name": "R grip",
+        "caught": "Knurl array missing or changed"
+      },
+      {
+        "name": "R lining",
+        "caught": "Cushion live subdivision"
+      },
+      {
+        "name": "R actuator",
+        "caught": "Six live simple drivers required"
+      },
+      {
+        "name": "R displaced medallion",
+        "caught": "R geometry does not follow the control readings"
+      },
+      {
+        "name": "R shifted screen",
+        "caught": "R geometry does not follow the control readings"
+      },
+      {
+        "name": "R flat pad",
+        "caught": "R Cushion surface changed [-33.86269760131836, -44.32731628417969, -46.482643127441406]"
+      },
+      {
+        "name": "R large cap",
+        "caught": "R Enamel cap surface changed [4.620214462280273, -51.65091323852539, -53.11547088623047]"
+      },
+      {
+        "name": "R pivot shift",
+        "caught": "R geometry does not follow the control readings"
+      },
+      {
+        "name": "R slid along shell",
+        "caught": "R Forged arc surface changed [-5.625002861022949, -50.03499984741211, 3.6220272319072676e-15]"
+      },
+      {
+        "name": "wrong scale",
+        "caught": "Metre scale changed"
+      }
+    ],
+    "restored": true
+  },
+  "clearance_scope": "Indexed triangle surface intersection checks limited to the named guide versus post and arc versus cap pairs. No general certification of fit or global interference.",
+  "clearance": {
+    "source_sha256": "f62db649a0de9c522bb22524234764c83e71d3dafdcecf024bddc3871fbf4d6e",
+    "arc": [
+      "Forged arc",
+      "Yoke saddle",
+      "Outer race"
+    ],
+    "caps": [
+      "Cushion",
+      "Enamel cap",
+      "Chassis",
+      "Clasp",
+      "Rear baffle",
+      "Bayonet",
+      "Pad welt"
+    ],
+    "guide": [
+      "Heel",
+      "Guide backing",
+      "Shoulder plate",
+      "Guide return -1",
+      "Guide return 1",
+      "Slide bearing",
+      "Throat insert",
+      "Guide crown",
+      "Hem"
+    ],
+    "posts": [
+      "Runner 1",
+      "Runner -1",
+      "Stem centre",
+      "Witness -1",
+      "Witness 1"
+    ],
+    "positions": [
+      [
+        "L",
+        "rail",
+        0,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        8,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        1,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        7,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        2,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        6,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        3,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        5,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        4,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        4,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        5,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        3,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        6,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        2,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        7,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        1,
+        45
+      ],
+      [
+        "L",
+        "rail",
+        8,
+        45
+      ],
+      [
+        "R",
+        "rail",
+        0,
+        45
+      ],
+      [
+        "L",
+        "cant",
+        -4,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        12,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        -3,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        11,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        -2,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        10,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        -1,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        9,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        0,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        8,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        1,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        7,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        2,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        6,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        3,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        5,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        4,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        4,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        5,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        3,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        6,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        2,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        7,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        1,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        8,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        0,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        9,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        -1,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        10,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        -2,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        11,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        -3,
+        21
+      ],
+      [
+        "L",
+        "cant",
+        12,
+        21
+      ],
+      [
+        "R",
+        "cant",
+        -4,
+        21
+      ]
+    ],
+    "indexed_comparisons": 1524,
+    "intersections": 0,
+    "restored": true
+  }
+}
